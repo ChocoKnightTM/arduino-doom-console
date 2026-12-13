@@ -4,7 +4,7 @@ Console portable faite maison autour d'un **Arduino UNO** et d'un écran OLED 12
 
 **English summary:** a handheld game console built around an Arduino UNO and a 128x64 SSD1306 OLED. It runs a stripped-down Doom (adapted from [doom-nano](https://github.com/daveruiz/doom-nano)) and an endless runner (Skydreams), with a joystick, a fire button, a passive buzzer and an SG90 servo used as a gauge. The case is 3D printed and the console runs on a 2S lithium battery pack. This repository holds the wiring, the bill of materials, the 3D files and the code written for this build. The documentation below is in French.
 
-Vidéo de présentation : *lien à ajouter une fois la vidéo publiée*
+Vidéo de présentation : https://www.youtube.com/watch?v=Y38x-2beB3g
 
 ## Contenu du dépôt
 
