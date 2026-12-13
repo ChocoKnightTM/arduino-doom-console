@@ -15,7 +15,7 @@ Vidéo de présentation : *lien à ajouter une fois la vidéo publiée*
 | `code/skydream/` | Jeu Skydreams (course sans fin) réécrit pour Arduino UNO |
 | `BOM.md` | Liste du matériel |
 
-Le code du jeu Doom adapté n'est pas encore dans ce dépôt, voir la section « Crédits et licences » plus bas.
+Le code du jeu Doom adapté est dans un fork de doom-nano : [ChocoKnightTM/doom-nano-console](https://github.com/ChocoKnightTM/doom-nano-console).
 
 ## Matériel
 
@@ -59,7 +59,7 @@ L'assemblage utilise un seul type de vis et d'inserts en laiton. L'élongateur a
 
 ## Jeux
 
-- **Doom** : version adaptée de [doom-nano](https://github.com/daveruiz/doom-nano), avec le joystick HW-504, le servo en jauge de vie (PWM matériel du Timer1, sans bibliothèque), un chien de garde de 4 s et une protection contre le blocage de l'écran I2C.
+- **Doom** : version adaptée de [doom-nano](https://github.com/daveruiz/doom-nano), disponible dans le fork [doom-nano-console](https://github.com/ChocoKnightTM/doom-nano-console) (la liste des modifications est au début de son README), avec le joystick HW-504, le servo en jauge de vie (PWM matériel du Timer1, sans bibliothèque), un chien de garde de 4 s et une protection contre le blocage de l'écran I2C.
 - **Skydreams** (`code/skydream/`) : course sans fin dans le ciel. Le servo monte avec la vitesse, et le record est gardé en EEPROM. Bibliothèques à installer dans l'IDE Arduino : `Adafruit GFX Library` et `Adafruit SSD1306` (les bibliothèques `Wire`, `Servo` et `EEPROM` sont fournies avec l'IDE).
 
 ## Limites et pistes d'amélioration
@@ -69,7 +69,7 @@ L'assemblage utilise un seul type de vis et d'inserts en laiton. L'élongateur a
 
 ## Crédits et licences
 
-- **doom-nano** par Dave Ruiz : base du jeu Doom adapté. Il reprend des sprites de Doom (id Software) simplifiés, une bibliothèque SSD1306 allégée de @miracoli dérivée de celle d'Adafruit, et le tutoriel de raycasting de lodev.org.
+- **doom-nano** par Dave Ruiz : base du jeu Doom adapté (son dépôt n'indique pas de licence, d'où le fork plutôt qu'une copie ici). Il reprend des sprites de Doom (id Software) simplifiés, une bibliothèque SSD1306 allégée de @miracoli dérivée de celle d'Adafruit, et le tutoriel de raycasting de lodev.org.
 - **Skydreams** par Frank Force (KilledByAPixel), JS1024 2026 : le jeu original est en JavaScript, la version Arduino de ce dépôt est une réécriture complète en C++. Voir aussi son dépôt [TinyCode](https://github.com/KilledByAPixel/TinyCode).
 - **Adafruit** pour les bibliothèques GFX et SSD1306 (licence BSD).
 - Le modèle 3D interactif utilise [three.js](https://threejs.org) (licence MIT).
